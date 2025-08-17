@@ -15,8 +15,7 @@ import os
 
 recognizer = sr.Recognizer()
 engine = pyttsx3.init() 
-newsapi = "26edce280e45420ab73a35fd74eb2d9d"
-
+newsapi = "Your key"
 
 def speak_old(text):
     engine.say(text)
@@ -45,7 +44,7 @@ def speak(text):
 
 
 def aiProcess(command):
-    client = OpenAI(api_key="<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>",
+    client = OpenAI(api_key="Your key",
     )
 
     completion = client.chat.completions.create(
